@@ -1,0 +1,51 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "a2fe74e1-b743-11d0-ae1a-00a0c90fffc3": {
+      "ProjectGuid": "a2fe74e1-b743-11d0-ae1a-00a0c90fffc3",
+      "DisplayName": "Miscellaneous Files",
+      "ColorIndex": -1
+    },
+    "1f4d7bd3-1639-4fb3-a778-5ea347dd2ab0": {
+      "ProjectGuid": "1f4d7bd3-1639-4fb3-a778-5ea347dd2ab0",
+      "DisplayName": "AMS.MODEL",
+      "ColorIndex": 0
+    },
+    "164e0eef-6320-440e-92f5-7f9e348e24c0": {
+      "ProjectGuid": "164e0eef-6320-440e-92f5-7f9e348e24c0",
+      "DisplayName": "AMS.DATA",
+      "ColorIndex": 1
+    },
+    "511275ca-d9d4-4361-9c51-055a4b228ced": {
+      "ProjectGuid": "511275ca-d9d4-4361-9c51-055a4b228ced",
+      "DisplayName": "AMS.MANAGER",
+      "ColorIndex": 2
+    },
+    "b4dc9064-bbc0-4d1d-924c-58ba5c736f0d": {
+      "ProjectGuid": "b4dc9064-bbc0-4d1d-924c-58ba5c736f0d",
+      "DisplayName": "AMS.WEB",
+      "ColorIndex": 3
+    },
+    "eb04c232-cc37-4bdf-8bc4-f1e5e1d97620": {
+      "ProjectGuid": "eb04c232-cc37-4bdf-8bc4-f1e5e1d97620",
+      "DisplayName": "BGW.DAL",
+      "ColorIndex": 4
+    },
+    "fa18f080-f9c1-41fc-a3cb-4c7d65f28d70": {
+      "ProjectGuid": "fa18f080-f9c1-41fc-a3cb-4c7d65f28d70",
+      "DisplayName": "BGW.APIMANAGER",
+      "ColorIndex": 5
+    },
+    "32e9eb9c-7034-4f78-bb18-f46a6f9b03b4": {
+      "ProjectGuid": "32e9eb9c-7034-4f78-bb18-f46a6f9b03b4",
+      "DisplayName": "BGW.API",
+      "ColorIndex": 6
+    },
+    "919fd655-f067-4ba2-b932-d926e85dd6b4": {
+      "ProjectGuid": "919fd655-f067-4ba2-b932-d926e85dd6b4",
+      "DisplayName": "Script Documents",
+      "ColorIndex": 7
+    }
+  },
+  "NextColorIndex": 8
+}

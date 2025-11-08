@@ -1,0 +1,48 @@
+﻿
+@{
+    ViewBag.Title = "FormAuth";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<script src="~/assets/project-container-js/Configs-js/Approval/_form_1.js"></script>
+<script src="~/assets/project-container-js/Configs-js/Form-auth/_useraction_list.js"></script>
+<script src="~/assets/project-container-js/Configs-js/Form-auth/Authorization-form-user.js"></script>
+@using (Html.BeginForm(null, null, FormMethod.Post, new { id = "myForm" }))
+{
+<div class="row">
+    <input type="hidden" name="empid" id="empid" value="@ViewBag.empid" />
+    <div class="col-lg-6 col-md-6 col-sm-12">
+        @Html.Partial("~/Views/Settings/PartialView/_FormList.cshtml")
+    </div>
+    <div class="col-lg-6 col-md-6 col-sm-12">
+        @Html.Partial("~/Views/Securities/Partial/_useractions.cshtml")
+    </div>
+    <div class="col-lg-6 col-md-6 col-sm-12">
+        <div class="col-lg-12 col-md-12 col-sm-12" style="padding-top:0.5%">
+            <div class="form-group col-lg-12 col-md-12 col-sm-12">
+                <label for="inputWarning" class="col-sm-12 control-label no-padding-right">
+                    <span class="span">&nbsp;</span> <label id="Emp">@ViewBag.empid</label>
+                </label>
+            </div>
+        </div>
+        <div class="col-lg-12 col-md-12 col-sm-12"  style="padding-top:0.5%" >
+            <div class="form-group col-lg-12 col-md-12 col-sm-12">
+                <label for="inputWarning" class="col-sm-12 control-label no-padding-right">
+                    <span class="span">&nbsp;</span> <label id="Form"></label>
+                </label>
+            </div>
+        </div>       
+    </div>
+</div>
+
+<div class="row buttonPanel">
+    <button type="button" class="btn btn-primary" id="back" onclick="location.href='@Url.Action("EmployeeList","FormAuthorization")'">
+        <i class="fa fa-arrow-circle-o-left" aria-hidden="true"></i>
+        Back To Employee
+    </button>
+    <button class="btn btn-primary btn-next" type="button" id="update">
+        <i class="ace-icon fa fa-pencil-square-o" aria-hidden="true"></i>
+        Update
+    </button>
+
+</div>
+}

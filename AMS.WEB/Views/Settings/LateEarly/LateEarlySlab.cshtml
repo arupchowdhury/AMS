@@ -1,0 +1,29 @@
+﻿
+@{
+    ViewBag.Title = "LateEarlySlab";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<script src="~/assets/project-container-js/Configs-js/Late-early-slab/Compensatory-slab.js"></script>
+<div class="row">
+    <div class="col-md-12 col-sm-12 col-xs-12">
+        <div class="col-md-12 col-sm-12 col-xs-12">
+            <table id="JQGrid_1"></table>
+            <div id="pagger_1"></div>
+        </div>
+    </div>
+
+</div>
+@using (Html.BeginForm(null, null, FormMethod.Post, new { id = "myForm" }))
+{
+    <div class="row buttonPanel">
+        <button type="button" class="btn btn-primary" id="fresh">
+            <i class="fa fa-refresh" aria-hidden="true"></i>
+            Refresh
+        </button>
+        <button class="btn btn-primary btn-next" type="button" id="update">
+            <i class="ace-icon fa fa-pencil-square-o" aria-hidden="true"></i>
+            Update
+        </button>
+
+    </div>
+}

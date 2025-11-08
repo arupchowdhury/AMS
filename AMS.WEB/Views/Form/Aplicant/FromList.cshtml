@@ -1,0 +1,16 @@
+﻿@model List<AMS.MODEL.ViewModel.ViewForm>
+@{
+    ViewBag.Title = "FromList";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+ 
+    @foreach(var item in Model)
+    {
+        <ul>
+            <li><a href="/@item.Controller/@item.ActionName">@item.FormName</a>  </li>
+        </ul>
+              
+    }
+
+

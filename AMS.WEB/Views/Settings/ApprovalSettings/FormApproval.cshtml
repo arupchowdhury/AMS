@@ -1,0 +1,60 @@
+﻿
+@{
+    ViewBag.Title = "FormApproval";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<script src="~/assets/project-container-js/Configs-js/Approval/Approval_settings.js"></script>
+<script src="~/assets/project-container-js/Configs-js/Approval/_form_1.js"></script>
+<script src="~/assets/project-container-js/Configs-js/Approval/_approval_satge.js"></script>
+
+@using (Html.BeginForm(null, null, FormMethod.Post, new { id = "myForm" }))
+{
+
+    <div class="row">
+        @Html.Hidden("DeptId")
+        @Html.Hidden("Id")
+        <div class="col-lg-12 col-md-12 col-sm-12">
+            <div class="form-group col-lg-6 col-md-6 col-sm-12">
+                <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                    <span class="span">&nbsp;</span>Dept.
+                </label>
+
+                <div class="col-sm-8">
+                    <div class="input-group">
+                        <div class="block input-icon input-icon-right">
+                            <select class="form-control chosen-select" id="Dept">
+                                @{
+                                    foreach (var item in ViewBag.CBODept)
+                                    {
+                                        <option value="@item.Value">@item.Text</option>
+                                    }
+                                }
+                            </select>
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-6 col-md-6 col-sm-12">
+            @Html.Partial("~/Views/Settings/PartialView/_FormList.cshtml")
+        </div>
+        <div class="col-lg-6 col-md-6 col-sm-12">
+            @Html.Partial("~/Views/Settings/PartialView/_ApprovalStage.cshtml")
+        </div>
+    </div>
+    <div class="row buttonPanel">
+        <button type="button" class="btn btn-primary" id="fresh">
+            <i class="fa fa-refresh" aria-hidden="true"></i>
+            Refresh
+        </button>
+        <button class="btn btn-primary btn-next" type="button" id="update">
+            <i class="ace-icon fa fa-pencil-square-o" aria-hidden="true"></i>
+            Update
+        </button>
+
+    </div>
+}
+
+

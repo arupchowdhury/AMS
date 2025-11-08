@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.32112.339
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AMS.WEB", "AMS.WEB\AMS.WEB.csproj", "{B4DC9064-BBC0-4D1D-924C-58BA5C736F0D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BGW.DAL", "BGW.DAL\BGW.DAL.csproj", "{EB04C232-CC37-4BDF-8BC4-F1E5E1D97620}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AMS.MODEL", "AMS.MODEL\AMS.MODEL.csproj", "{1F4D7BD3-1639-4FB3-A778-5EA347DD2AB0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AMS.DATA", "AMS.DATA\AMS.DATA.csproj", "{164E0EEF-6320-440E-92F5-7F9E348E24C0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AMS.MANAGER", "AMS.MANAGER\AMS.MANAGER.csproj", "{511275CA-D9D4-4361-9C51-055A4B228CED}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BGW.API", "BGW.API\BGW.API.csproj", "{32E9EB9C-7034-4F78-BB18-F46A6F9B03B4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BGW.APIMANAGER", "BGW.APIMANAGER\BGW.APIMANAGER.csproj", "{FA18F080-F9C1-41FC-A3CB-4C7D65F28D70}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B4DC9064-BBC0-4D1D-924C-58BA5C736F0D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4DC9064-BBC0-4D1D-924C-58BA5C736F0D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4DC9064-BBC0-4D1D-924C-58BA5C736F0D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4DC9064-BBC0-4D1D-924C-58BA5C736F0D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EB04C232-CC37-4BDF-8BC4-F1E5E1D97620}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EB04C232-CC37-4BDF-8BC4-F1E5E1D97620}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EB04C232-CC37-4BDF-8BC4-F1E5E1D97620}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EB04C232-CC37-4BDF-8BC4-F1E5E1D97620}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1F4D7BD3-1639-4FB3-A778-5EA347DD2AB0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F4D7BD3-1639-4FB3-A778-5EA347DD2AB0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F4D7BD3-1639-4FB3-A778-5EA347DD2AB0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F4D7BD3-1639-4FB3-A778-5EA347DD2AB0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{164E0EEF-6320-440E-92F5-7F9E348E24C0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{164E0EEF-6320-440E-92F5-7F9E348E24C0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{164E0EEF-6320-440E-92F5-7F9E348E24C0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{164E0EEF-6320-440E-92F5-7F9E348E24C0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{511275CA-D9D4-4361-9C51-055A4B228CED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{511275CA-D9D4-4361-9C51-055A4B228CED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{511275CA-D9D4-4361-9C51-055A4B228CED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{511275CA-D9D4-4361-9C51-055A4B228CED}.Release|Any CPU.Build.0 = Release|Any CPU
+		{32E9EB9C-7034-4F78-BB18-F46A6F9B03B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{32E9EB9C-7034-4F78-BB18-F46A6F9B03B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{32E9EB9C-7034-4F78-BB18-F46A6F9B03B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{32E9EB9C-7034-4F78-BB18-F46A6F9B03B4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FA18F080-F9C1-41FC-A3CB-4C7D65F28D70}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FA18F080-F9C1-41FC-A3CB-4C7D65F28D70}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FA18F080-F9C1-41FC-A3CB-4C7D65F28D70}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FA18F080-F9C1-41FC-A3CB-4C7D65F28D70}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {935A48E5-CB74-42B6-B0C6-A05609DA9EF7}
+	EndGlobalSection
+EndGlobal

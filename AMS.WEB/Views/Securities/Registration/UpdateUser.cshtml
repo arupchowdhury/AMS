@@ -1,0 +1,182 @@
+﻿@model AMS.MODEL.ViewModel.ViewReg
+@{
+    ViewBag.Title = "UpdateUser";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<script src="~/assets/project-container-js/User/Update-user.js"></script>
+<div class="row">
+    <div class="col-sm-12 col-md-12 col-lg-12" style="padding-bottom:1%">
+        <div class="col-lg-4 col-md-4 col-sm-4 form-horizontal">
+            <div class="form-group">
+                <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                    <span class="span">&nbsp;</span>Employee Code
+                </label>
+                <div class="col-sm-8">
+                    <div class="input-group">
+                        <div class="block input-icon input-icon-right">
+                            @Html.DisplayFor(m => m.Employee.EmployeeId, new { @class = "form-control width-100", @readonly = "readonly" })
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                    <span class="span">&nbsp;</span>Employee Name
+                </label>
+                <div class="col-sm-8">
+                    <div class="input-group">
+                        <div class="block input-icon input-icon-right">
+                            @Html.DisplayFor(m => m.Employee.EmployeeName, new { @class = "form-control width-100", @readonly = "readonly" })
+                            @*@Html.ValidationMessageFor(m => m.Period)*@
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                    <span class="span">&nbsp;</span>Divission
+                </label>
+                <div class="col-sm-8">
+                    <div class="input-group">
+                        <span class="block input-icon input-icon-right">
+                            @Html.DisplayFor(m => m.Employee.Divission, new { @class = "form-control width-100 ", @readonly = "readonly" })
+
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                    <span class="span">&nbsp;</span>Dept.
+                </label>
+                <div class="col-sm-8">
+                    <div class="input-group">
+                        <span class="block input-icon input-icon-right">
+                            @Html.DisplayFor(m => m.Employee.Dept, new { @class = "form-control width-100", @readonly = "readonly" })
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                    <span class="span">&nbsp;</span>Designation
+                </label>
+                <div class="col-sm-8">
+                    <div class="input-group">
+                        <div class="input-icon input-icon-right">
+                            @Html.DisplayFor(m => m.Employee.Designation, new { @class = "form-control width-100", @readonly = "readonly" })
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 col-md-4 col-sm-4 col-lg-offset-4 col-md-offset-4 form-horizontal">
+            <div class="form-group">
+                <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                    <span class="span">&nbsp;</span>Joining Date
+                </label>
+                <div class="col-sm-8">
+                    <div class="input-group">
+                        <div class="input-icon input-icon-right">
+                            :@Html.DisplayFor(m => m.Employee.JoiningDate, new { @class = "form-control width-100 dateBD date-picker", @readonly = "readonly" })
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                    <span class="span">&nbsp;</span>Grade
+                </label>
+                <div class="col-sm-8">
+                    <div class="input-group">
+                        <div class="input-icon input-icon-right">
+                            :@Html.DisplayFor(m => m.Employee.Grade, new { @class = "form-control width-100", @required = "required", @readonly = "readonly" })
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="col-sm-12 col-md-12 col-lg-12" style="padding-bottom:1%">
+        @Html.HiddenFor(e => e.Registration.Id)
+        @Html.HiddenFor(e => e.Registration.Dept)
+        <div class="col-lg-4 col-md-4 col-sm-4 form-horizontal">
+            <div class="form-group">
+                <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                    <span class="span">&nbsp;</span>E-mail
+                </label>
+                <div class="col-sm-8">
+                    <div class="input-group">
+                        <div class="block input-icon input-icon-right">
+                            @Html.TextBoxFor(m => m.Registration.Email, new { @class = "form-control width-100", @readonly = "readonly" })
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                    <span class="span">&nbsp;</span>User Type
+                </label>
+                <div class="col-sm-8">
+                    <div class="input-group">
+                        <div class="block input-icon input-icon-right">
+                            @Html.DropDownListFor(m => m.Registration.UserType, (List<SelectListItem>)ViewBag.cboUserType, new { @class = "form-control width-100", @readonly = "readonly" })
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                    <span class="span">&nbsp;</span>Password
+                </label>
+                <div class="col-sm-8">
+                    <div class="input-group">
+                        <span class="block input-icon input-icon-right">
+                            @Html.TextBoxFor(m => m.Registration.Password, new { @class = "form-control width-100 ", @readonly = "readonly" })
+
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                    <span class="span">&nbsp;</span>Confirm Password
+                </label>
+                <div class="col-sm-8">
+                    <div class="input-group">
+                        <span class="block input-icon input-icon-right">
+                            @Html.TextBoxFor(m => m.Registration.ConfirmPassword, new { @class = "form-control width-100 ", @readonly = "readonly" })
+
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 col-md-4 col-sm-4 col-lg-offset-4 col-md-offset-4 form-horizontal">
+
+        </div>
+    </div>
+</div>
+
+
+<div class="row buttonPanel">
+    <button type="button" class="btn btn-primary" id="back">
+        <i class="fa fa-arrow-circle-o-left" aria-hidden="true"></i>
+        Back
+    </button>
+    <button class="btn btn-primary btn-next" type="button" id="update">
+        <i class="ace-icon fa fa-pencil-square-o" aria-hidden="true"></i>
+        Update
+    </button>
+
+</div>
